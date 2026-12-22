@@ -6,6 +6,7 @@ Apps for a 64×32 LED matrix running [ByteBoard](https://github.com/verdantran/B
 | | |
 |---|---|
 | <img src="apps/event_horizon/screenshot.webp" width="256" alt="Event Horizon"> | **[Event Horizon](apps/event_horizon)**<br>An unbroken 18-second shot into a black hole, down a wormhole and out somewhere new. The light bending is calculated, not drawn, and every showing is different. |
+| <img src="apps/one_perfect_day/screenshot.webp" width="256" alt="One Perfect Day"> | **[One Perfect Day](apps/one_perfect_day)**<br>A low flight up a river valley, from sunrise to sunset to the northern lights, in 18 seconds. The land is a new one every time. |
 | <img src="apps/desk_terrarium/screenshot.webp" width="256" alt="Desk Terrarium"> | **[Desk Terrarium](apps/desk_terrarium)**<br>A new plant each month that grows a little every day, under a sky that follows the time and the seasons. Now and then something drops by. |
 | <img src="apps/aquarium_clock/screenshot.webp" width="256" alt="Aquarium Clock"> | **[Aquarium Clock](apps/aquarium_clock)**<br>A clock in a fish tank. The shoal changes daily, and some dates bring a rare visitor. |
 | <img src="apps/life_clock/screenshot.webp" width="256" alt="Life Clock"> | **[Life Clock](apps/life_clock)**<br>The time dissolves by the rules of Conway's Game of Life, then runs backwards until it is the time again. |
