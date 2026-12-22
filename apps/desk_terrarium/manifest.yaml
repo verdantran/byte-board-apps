@@ -1,0 +1,8 @@
+---
+id: desk-terrarium
+name: Desk Terrarium
+summary: A plant that grows all month
+desc: A new plant each month that grows a little every day, under a sky that follows the time and the seasons. Now and then something drops by.
+author: verdantran
+fileName: desk_terrarium.star
+packageName: deskterrarium

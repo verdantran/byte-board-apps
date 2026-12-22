@@ -1,0 +1,8 @@
+---
+id: daily-art
+name: Daily Art
+summary: New generative art each day
+desc: Plasma, fireworks, a maze, a kaleidoscope, a flow field or an automaton. The date picks the style, the colours and the details.
+author: verdantran
+fileName: daily_art.star
+packageName: dailyart

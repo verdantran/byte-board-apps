@@ -1,0 +1,8 @@
+---
+id: aquarium-clock
+name: Aquarium Clock
+summary: The time, with fish
+desc: A clock in a fish tank. The shoal changes daily, and some dates bring a rare visitor.
+author: verdantran
+fileName: aquarium_clock.star
+packageName: aquariumclock

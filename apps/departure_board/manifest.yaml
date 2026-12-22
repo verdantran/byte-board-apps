@@ -1,0 +1,8 @@
+---
+id: departure-board
+name: Departure Board
+summary: Trains to imaginary places
+desc: Departures for Narnia, Atlantis and other places you can't get to, with reasons for the delay.
+author: verdantran
+fileName: departure_board.star
+packageName: departureboard

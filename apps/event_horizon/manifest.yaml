@@ -1,0 +1,8 @@
+---
+id: event-horizon
+name: Event Horizon
+summary: Fall into a black hole
+desc: An unbroken 18-second shot into a black hole, down a wormhole and out somewhere new. The light bending is calculated, not drawn, and every showing is different.
+author: verdantran
+fileName: event_horizon.star
+packageName: eventhorizon

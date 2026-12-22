@@ -1,0 +1,8 @@
+---
+id: life-clock
+name: Life Clock
+summary: A clock that falls apart
+desc: The time dissolves by the rules of Conway's Game of Life, then runs backwards until it is the time again.
+author: verdantran
+fileName: life_clock.star
+packageName: lifeclock
